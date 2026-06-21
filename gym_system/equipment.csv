@@ -1,0 +1,4 @@
+equipment_id,branch_id,equipment_name,purchase_date
+1,1,Treadmill,2024-01-01
+2,2,Bike,2024-02-01
+3,3,Rowing Machine,2024-03-01

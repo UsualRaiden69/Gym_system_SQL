@@ -1,0 +1,3 @@
+membership_type_id,membership_name,duration_days,price
+1,Day Pass,1,10.00
+2,Monthly Membership,30,50.00

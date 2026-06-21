@@ -1,0 +1,6 @@
+member_id,first_name,last_name,email,phone,join_date,home_branch_id,gender,age
+1,John,Smith,john@gmail.com,37060000001,2025-01-10,1,male,46
+2,Anna,Brown,anna@gmail.com,37060000002,2025-02-15,2,female,21
+3,Mark,White,mark@gmail.com,37060000003,2025-03-20,1,male,32
+4,Emily,Johnson,emily@gmail.com,37060000004,2025-03-25,3,female,24
+5,David,Lee,david@gmail.com,37060000005,2025-04-01,2,male,47
